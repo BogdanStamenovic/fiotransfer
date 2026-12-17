@@ -17,3 +17,7 @@ commands:
     linux: ./ownbox.sh fioget
     darwin: ./ownbox.sh fioget
     windows: 'powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\fiotransfer.ps1 fioget'
+
+dependencies:
+  - curl
+  - node
